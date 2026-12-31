@@ -5,5 +5,8 @@ libs = ["lib"]
 optimizer = true
 optimizer_runs = 20
 via_ir = true
+# Exclude optional compiler metadata to keep Factory runtime under EIP-170 on Shanghai.
+bytecode_hash = "none"
+cbor_metadata = false
 
 # See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
